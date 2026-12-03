@@ -1,4 +1,5 @@
-# KOS LIFE — GLB Lab
-Eksperimen visual memakai model neon-apartment-block.glb asli dari pengguna. Model tidak diubah menjadi denah 4 lantai. Kamera depan lurus, tombol putar model 90° untuk memilih fasad. Pilihan siang/sore/malam, zoom, fullscreen. Halaman sederhana sementara. Tidak ada gameplay.
+# KOS LIFE v0.3 — Visual Lab
+Standalone architecture experiment; does not replace the v0.2 simulation. Four floors, four facade room modules per floor, left stairs, flat roof, courtyard, security post and motorcycles. Procedural geometry, not a screenshot background. Interior layout, gameplay and NPCs intentionally excluded in this visual pass. No browser/device visual test performed.
 
-Upload isi folder ke GitHub, import di Vercel (Vite, npm run build, dist). Lokal: npm install && npm run dev. Model disertakan di public, tidak perlu API key. Pastikan lisensi model mengizinkan publikasi.
+## Deploy
+Upload contents of this folder to a new GitHub repository (or separate branch). Import into Vercel, choose Vite, build `npm run build`, output `dist`. Local: `npm install` then `npm run dev`. Use landscape for reference composition. Lighting presets and quality controls are available. Rendering occurs on demand, not continuously.
